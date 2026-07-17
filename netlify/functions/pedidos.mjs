@@ -1,0 +1,1 @@
+export default async function handler(){return new Response(JSON.stringify({ok:true,mensaje:"Esta función ya no se usa; el portal consulta Apps Script directamente."}),{status:200,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}})}
